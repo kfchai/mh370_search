@@ -1,0 +1,29 @@
+segment,timestamp_utc,latitude,longitude,altitude_ft,speed_kts,heading_deg,source,notes
+ADS-B,2014-03-07T16:41:00Z,2.7456,101.7072,0,0,0,ADS-B,Takeoff from KLIA runway 32R
+ADS-B,2014-03-07T16:42:00Z,2.760,101.710,1500,165,320,ADS-B,Initial climb
+ADS-B,2014-03-07T16:46:00Z,2.930,101.680,10000,280,350,ADS-B,Climbing through FL100
+ADS-B,2014-03-07T16:55:00Z,3.500,101.600,25000,350,25,ADS-B,Climbing northeast
+ADS-B,2014-03-07T17:01:00Z,4.200,101.900,35000,471,25,ADS-B,Cruise altitude FL350
+ADS-B,2014-03-07T17:07:00Z,5.000,102.300,35000,471,25,ADS-B,En route to Beijing
+ADS-B,2014-03-07T17:15:00Z,5.700,102.800,35000,471,25,ADS-B,Approaching IGARI
+ADS-B,2014-03-07T17:19:00Z,6.100,103.200,35000,471,25,ADS-B,Near IGARI waypoint. Last ACARS at 17:07
+ADS-B,2014-03-07T17:20:36Z,6.933,103.583,35000,471,25,ADS-B,"Last ADS-B position, near IGARI"
+ADS-B,2014-03-07T17:21:13Z,6.967,103.583,35000,471,25,ADS-B,Last secondary radar contact (transponder off after this)
+MILITARY_RADAR,2014-03-07T17:22:00Z,6.600,103.400,0,,250,Malaysian military radar,Turnback detected - heading southwest
+MILITARY_RADAR,2014-03-07T17:25:00Z,6.300,103.000,0,,240,Malaysian military radar,Heading west across peninsula
+MILITARY_RADAR,2014-03-07T17:30:00Z,5.900,102.200,0,,250,Malaysian military radar,Crossing Malaysian peninsula
+MILITARY_RADAR,2014-03-07T17:35:00Z,5.600,101.500,0,,260,Malaysian military radar,Over Kelantan/Perak border area
+MILITARY_RADAR,2014-03-07T17:45:00Z,5.400,100.500,0,,280,Malaysian military radar,Approaching Penang
+WAYPOINT_VAMPI,2014-03-07T17:52:00Z,5.367,100.183,0,,290,Malaysian military radar,Near waypoint VAMPI (Penang area)
+MILITARY_RADAR,2014-03-07T18:00:00Z,5.500,99.500,0,,295,Malaysian military radar,Over Strait of Malacca
+WAYPOINT_MEKAR,2014-03-07T18:15:00Z,5.817,97.333,0,,295,Malaysian military radar,Near waypoint MEKAR
+MILITARY_RADAR,2014-03-07T18:22:12Z,6.583,96.333,0,,295,Malaysian military radar,Last primary radar contact - northwest of Sumatra
+INMARSAT_HANDSHAKE,2014-03-07T18:25:27Z,,,,,,Inmarsat 3F-1,"First handshake after turnback (log-on request, aircraft-initiated)"
+INMARSAT_HANDSHAKE,2014-03-07T19:41:00Z,,,,,,Inmarsat 3F-1,Handshake - BTO/BFO recorded
+INMARSAT_HANDSHAKE,2014-03-07T20:41:00Z,,,,,,Inmarsat 3F-1,Handshake - BTO/BFO recorded
+INMARSAT_HANDSHAKE,2014-03-07T21:41:00Z,,,,,,Inmarsat 3F-1,Handshake - BTO/BFO recorded
+INMARSAT_HANDSHAKE,2014-03-07T22:41:00Z,,,,,,Inmarsat 3F-1,Handshake - BTO/BFO recorded
+INMARSAT_HANDSHAKE,2014-03-08T00:11:00Z,,,,,,Inmarsat 3F-1,"Handshake - BTO/BFO recorded. Last complete handshake pair."
+INMARSAT_HANDSHAKE,2014-03-08T00:19:29Z,,,,,,Inmarsat 3F-1,"Partial handshake (log-on request, likely power cycle). Last electronic signal from aircraft."
+UNANSWERED_CALL,2014-03-07T18:39:00Z,,,,,,Inmarsat 3F-1,Unanswered ground-to-air phone call (BFO only)
+UNANSWERED_CALL,2014-03-08T23:14:00Z,,,,,,Inmarsat 3F-1,Unanswered ground-to-air phone call (BFO only)

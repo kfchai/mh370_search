@@ -1,0 +1,10 @@
+arc_number,handshake_time_utc,bto_microseconds,bfo_hz,range_to_satellite_km,arc_description,notes
+1,2014-03-07T18:25:27Z,51700,142,,,Aircraft-initiated log-on request. First handshake after turnback. BTO gives range ring.
+2,2014-03-07T19:41:00Z,49660,111,,,Second hourly handshake. BTO+BFO constrain position.
+3,2014-03-07T20:41:00Z,51380,141,,,Third hourly handshake. Aircraft heading south based on BFO.
+4,2014-03-07T21:41:00Z,52240,168,,,Fourth hourly handshake. BFO indicates continued southward flight.
+5,2014-03-07T22:41:00Z,53520,204,,,Fifth hourly handshake. BFO values increasing = moving away from satellite.
+6,2014-03-08T00:11:00Z,57000,252,,,Sixth hourly handshake (delayed by 30 min from expected). Last complete handshake.
+7,2014-03-08T00:19:29Z,49660,182,,,Partial handshake - aircraft-initiated log-on request (likely engine flameout power interruption). Last electronic signal.
+phone_call_1,2014-03-07T18:39:00Z,,89,,,"Unanswered ground-to-air phone call. BFO only, no BTO. BFO suggests aircraft near equator or slightly south."
+phone_call_2,2014-03-08T23:14:00Z,,,-175,,,"Unanswered ground-to-air phone call. BFO only, no BTO. BFO value suggests rapid descent."

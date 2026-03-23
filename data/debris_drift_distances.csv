@@ -1,0 +1,10 @@
+item_id,description,recovery_date,recovery_lat,recovery_lon,days_adrift,straight_line_km_from_33S_95E,straight_line_km_from_35S_92E,likely_drift_path,notes
+1,Right flaperon,2015-07-29,-21.103,55.648,509,5500,5200,"SEC westward then EMC southward along Madagascar, then north to Reunion","First confirmed piece. Heavily colonized by barnacles (Lepas anatifera) consistent with ~16 months in open ocean."
+2,Right outboard flap section,2015-12-22,-16.850,49.917,655,5800,5500,"SEC westward to Madagascar east coast","Found on Ile Sainte Marie, northeast Madagascar"
+3,Right horizontal stabilizer,2016-02-27,-22.000,35.317,722,6200,5900,"SEC + Mozambique Channel","Found on sandbar near Vilankulo, Mozambique"
+4,Engine cowling (RR logo),2016-03-02,-34.183,22.133,725,7400,7100,"SEC + Agulhas Current southwestward","Mossel Bay, South Africa - carried by Agulhas Current"
+5,Interior panel,2016-03-22,-19.717,63.417,745,4300,4000,"SEC westward","Rodrigues Island, Mauritius - windage-driven"
+6,Right outboard flap trailing edge,2016-04-24,-5.050,39.783,778,7200,6900,"SEC + East African Coastal Current northward","Pemba Island, Tanzania - confirms northward transport"
+7,Wing flap segment,2016-06-10,-24.783,47.217,825,5400,5100,"SEC + EMC","Sainte Luce, southeast Madagascar"
+8,Engine cowling (gray paint),2016-06-23,-34.183,22.133,838,7400,7100,"Agulhas Current","Second piece at Mossel Bay, South Africa"
+12,No step stencil panel,2016-08-01,-23.500,35.500,877,6200,5900,"SEC + Mozambique Channel","Inhambane, Mozambique - confirmed MH370"

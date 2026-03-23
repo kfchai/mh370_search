@@ -1,0 +1,21 @@
+item_id,description,discovery_date,location_name,country,latitude,longitude,confirmation_status,identifying_marks,source
+1,Right flaperon (Boeing 777),2015-07-29,Saint-André beach,Réunion (France),-21.103,55.648,Confirmed MH370,Part number matched B777; marine life growth consistent with 16 months in ocean,ATSB/French DGA
+2,Right outboard flap section,2015-12-22,Riake beach Île Sainte-Marie,Madagascar,-16.850,49.917,Almost certainly MH370,Consistent with B777 trailing edge flap,Malaysian MOTAT
+3,Right horizontal stabilizer panel,2016-02-27,Vilankulo sandbar,Mozambique,-22.000,35.317,Almost certainly MH370,Stenciled letters and part numbers consistent with B777,ATSB
+4,Engine cowling fragment with Rolls-Royce logo,2016-03-02,Mossel Bay,South Africa,-34.183,22.133,Almost certainly MH370,Rolls-Royce Trent 892 engine cowling fragment,ATSB
+5,Interior panel fragment,2016-03-22,Rodrigues Island,Mauritius,-19.717,63.417,Almost certainly MH370,Interior trim panel consistent with B777 cabin,ATSB
+6,Right outboard flap trailing edge,2016-04-24,Pemba Island,Tanzania,-5.050,39.783,Confirmed MH370,Part number 5400-1164-9601 traced to 9M-MRO (MH370),Malaysian MOTAT
+7,Wing flap segment,2016-06-10,Antsiraka beach Sainte Luce,Madagascar,-24.783,47.217,Almost certainly MH370,Consistent with B777 outboard flap,ATSB
+8,Engine cowling with gray paint,2016-06-23,Mossel Bay,South Africa,-34.183,22.133,Almost certainly MH370,Paint scheme consistent with MAS livery,ATSB
+9,Interior panel fragment,2016-06-24,Madagascar (east coast),Madagascar,-15.500,50.000,Probably MH370,Decorative laminate consistent with B777 interior,ATSB
+10,Cabin partition/floor panel,2016-06-30,Diani Beach,Kenya,-4.317,39.583,Probably MH370,Honeycomb sandwich panel consistent with B777,ATSB
+11,Wing-to-body fairing fragment,2016-07-15,Ngazidja (Grande Comore),Comoros,-11.750,43.333,Probably MH370,Composite structure consistent with B777,ATSB
+12,No step stencil panel,2016-08-01,Mozambique (Inhambane),Mozambique,-23.500,35.500,Confirmed MH370,"NO STEP stencil and MAS maintenance markings, traced to 9M-MRO",Malaysian MOTAT
+13,Right outboard wing flap,2016-09-15,Pemba (Cabo Delgado),Mozambique,-12.967,40.517,Probably MH370,Consistent with B777 flap structure,ATSB
+14,Interior closet panel with Zodiac logo,2016-10-01,Madagascar (northeast),Madagascar,-15.000,50.500,Probably MH370,Zodiac Aerospace marking consistent with B777 galley,ATSB
+15,Wing leading edge fragment,2016-11-01,Mauritius (east coast),Mauritius,-20.200,57.783,Almost certainly MH370,Consistent with B777 leading edge structure,ATSB
+16,Seat frame support,2016-12-01,Madagascar (Antsirananana),Madagascar,-12.300,49.300,Probably MH370,Seat track fitting consistent with B777,ATSB
+17,Wing flap fairing,2017-01-01,South Africa (KZN coast),South Africa,-30.000,31.000,Probably MH370,Fairing structure consistent with B777,ATSB
+18,Nose gear door fragment,2017-03-03,Madagascar (Sainte Marie),Madagascar,-17.000,49.900,Almost certainly MH370,Consistent with B777 nose landing gear door,ATSB
+19,Interior panel with seat track,2017-06-01,Tanzania (Mafia Island),Tanzania,-7.917,39.767,Probably MH370,Interior floor panel with seat rail,ATSB
+20,Wing panel with fastener holes,2018-01-15,Madagascar (Fort Dauphin),Madagascar,-25.033,47.000,Probably MH370,Skin panel with rivet pattern consistent with B777,ATSB

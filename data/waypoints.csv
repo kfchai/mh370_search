@@ -1,0 +1,17 @@
+waypoint,latitude,longitude,type,notes
+KLIA,2.7456,101.7072,airport,Kuala Lumpur International Airport - departure
+IGARI,6.9353,103.5831,waypoint,ATC handoff point Malaysia/Vietnam FIR. Last ADS-B near here.
+BITOD,6.5000,103.0000,waypoint,Near turnback point
+VAMPI,5.3667,100.1833,waypoint,Waypoint near Penang - military radar track passed near here
+GIVAL,5.4500,100.0000,waypoint,Waypoint in Strait of Malacca
+MEKAR,5.8167,97.3333,waypoint,Waypoint on airway N571 - last identified waypoint on radar track
+NILAM,5.5000,96.0000,waypoint,Possible waypoint after MEKAR
+IGOGU,5.3333,95.3333,waypoint,Possible waypoint after NILAM
+LAGOG,4.0000,93.0000,waypoint,Speculated waypoint on southern route
+DOTEN,2.5000,91.0000,waypoint,Speculated waypoint (Andaman Sea)
+NOPEK,0.0000,93.7500,waypoint,Speculated waypoint on southern Indian Ocean route
+BEDAX,-2.0000,93.0000,waypoint,Speculated waypoint further south
+SANOB,-8.0000,93.0000,waypoint,Speculated equator-crossing waypoint
+RUNUT,-14.0000,93.0000,waypoint,Speculated mid-Indian Ocean waypoint
+PENANG,5.2970,100.2770,airport,Penang International Airport - aircraft passed overhead
+BANDA_ACEH,5.5231,95.4197,reference,Northern tip of Sumatra - radar coverage limit

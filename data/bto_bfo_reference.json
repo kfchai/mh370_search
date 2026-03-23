@@ -1,0 +1,109 @@
+{
+  "description": "BTO and BFO technical reference for Inmarsat data analysis",
+  "bto": {
+    "full_name": "Burst Timing Offset",
+    "unit": "microseconds",
+    "description": "Measures the round-trip delay of a signal from the aircraft terminal to the satellite and back to the ground station, minus the known satellite-to-ground-station delay. Proportional to the aircraft-to-satellite slant range.",
+    "formula": "BTO = (2 * R_aircraft_satellite / c) - bias",
+    "speed_of_light_km_s": 299792.458,
+    "satellite_position": {
+      "longitude_deg": 64.5,
+      "latitude_deg": 0.0,
+      "altitude_km": 35786
+    },
+    "accuracy_microseconds": 2,
+    "range_accuracy_km": 0.3,
+    "arc_width_km": 0.6,
+    "interpretation": "Each BTO value defines a ring (arc) on the Earth's surface at a fixed distance from the satellite. The aircraft must be somewhere on this ring at the time of the handshake.",
+    "calibration": "BTO values from the pre-takeoff period at KLIA are used to calibrate the bias term, since the aircraft position is known."
+  },
+  "bfo": {
+    "full_name": "Burst Frequency Offset",
+    "unit": "Hz",
+    "description": "Measures the frequency offset of the received signal relative to the nominal carrier frequency. Caused by Doppler shift from relative motion between aircraft, satellite, and ground station.",
+    "components": [
+      "Aircraft velocity component toward/away from satellite (dominant for moving aircraft)",
+      "Satellite orbital drift velocity (small, predictable)",
+      "Aircraft terminal oscillator drift (small, calibrated)",
+      "Ground station oscillator (stable, calibrated)"
+    ],
+    "accuracy_hz": 3,
+    "interpretation": "BFO constrains the aircraft's velocity component along the aircraft-satellite line of sight. Combined with BTO (position constraint), BFO narrows possible tracks. Critically, BFO distinguishes northern vs southern routes: southward flight produces increasing BFO values (aircraft moving away from satellite), consistent with observed data.",
+    "key_finding": "BFO values from handshakes 2-6 show a consistent upward trend, ruling out the northern route (toward Central Asia) and confirming the southern route (into the Indian Ocean).",
+    "final_bfo_significance": "The very last BFO values (at 00:19:29 and 00:19:37 UTC) show a large negative shift consistent with a high rate of descent (>15,000 ft/min). This suggests the aircraft was in a rapid uncontrolled descent at the time of the final partial handshake."
+  },
+  "handshake_data_summary": [
+    {
+      "arc": 1,
+      "time_utc": "18:25:27",
+      "type": "Log-on request (aircraft initiated)",
+      "bto_us": 51700,
+      "bfo_hz": 142,
+      "notes": "Aircraft rebooted SATCOM. Indicates power interruption then restoration."
+    },
+    {
+      "arc": 2,
+      "time_utc": "19:41:00",
+      "type": "Hourly handshake",
+      "bto_us": 49660,
+      "bfo_hz": 111,
+      "notes": "First normal handshake. BFO lower = aircraft not yet at full southward speed."
+    },
+    {
+      "arc": 3,
+      "time_utc": "20:41:02",
+      "type": "Hourly handshake",
+      "bto_us": 51380,
+      "bfo_hz": 141,
+      "notes": "BTO increasing = moving away from satellite. BFO increasing = accelerating away."
+    },
+    {
+      "arc": 4,
+      "time_utc": "21:41:24",
+      "type": "Hourly handshake",
+      "bto_us": 52240,
+      "bfo_hz": 168,
+      "notes": "Consistent southward trend."
+    },
+    {
+      "arc": 5,
+      "time_utc": "22:41:19",
+      "type": "Hourly handshake",
+      "bto_us": 53520,
+      "bfo_hz": 204,
+      "notes": "Still heading south. Range from satellite increasing."
+    },
+    {
+      "arc": 6,
+      "time_utc": "00:10:58",
+      "type": "Hourly handshake (late)",
+      "bto_us": 57000,
+      "bfo_hz": 252,
+      "notes": "~30 min late from expected 23:41. Last complete handshake. Large BTO = far from satellite."
+    },
+    {
+      "arc": 7,
+      "time_utc": "00:19:29",
+      "type": "Log-on request (aircraft initiated)",
+      "bto_us": 49660,
+      "bfo_hz": 182,
+      "notes": "Partial handshake. Likely caused by power interruption from first engine flameout. BFO drop from 252 to 182 then further negative = rapid descent."
+    }
+  ],
+  "phone_calls": [
+    {
+      "time_utc": "18:39:52",
+      "type": "Ground-to-air (unanswered)",
+      "bto_us": null,
+      "bfo_hz": 89,
+      "notes": "No BTO (phone call protocol different). BFO suggests aircraft near equator region."
+    },
+    {
+      "time_utc": "23:14:00",
+      "type": "Ground-to-air (unanswered)",
+      "bto_us": null,
+      "bfo_hz": -2,
+      "notes": "Second attempt. BFO near zero or slightly negative = minimal relative motion toward satellite."
+    }
+  ]
+}

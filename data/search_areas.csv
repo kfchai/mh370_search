@@ -1,0 +1,11 @@
+search_phase,search_name,organization,start_date,end_date,area_km2,method,result,boundary_lat_north,boundary_lat_south,boundary_lon_west,boundary_lon_east,notes
+Phase1,Surface search (multinational),26 countries,2014-03-08,2014-04-28,4600000,Visual/radar aerial and surface,No wreckage found,5.0,-40.0,60.0,120.0,Largest search in aviation history; shifted from South China Sea to southern Indian Ocean
+Phase2_initial,Bluefin-21 AUV search,JACC/Phoenix International,2014-04-14,2014-05-28,860,Side-scan sonar (AUV),No wreckage found,-26.883,-26.967,101.000,101.133,"Near original acoustic detection area; 4500m depth limit"
+Phase2_wide,Underwater search Phase 1,ATSB/Fugro,2014-10-06,2015-05-28,27500,Towed deep-sea sonar (GO Phoenix),No wreckage found,-35.5,-39.5,87.5,93.5,Along 7th arc priority area
+Phase2_extended,Underwater search Phase 2,ATSB/Fugro,2015-06-01,2016-01-31,60000,"Towed sonar, AUV (Fugro Equator, Discovery, Supporter)",No wreckage found,-33.0,-39.5,87.0,96.0,Extended search width around 7th arc
+Phase2_final,Underwater search Phase 3,ATSB/Fugro,2016-02-01,2017-01-17,120000,"Towed sonar, AUV",No wreckage found,-32.0,-39.5,85.0,99.0,"Final ATSB-led search; 120,000 km2 total searched"
+Phase3,Ocean Infinity search,Ocean Infinity (No Find No Fee),2018-01-22,2018-05-29,112000,"AUV fleet (8 Hugin AUVs), multibeam sonar",No wreckage found,-25.0,-36.0,93.0,100.0,Focused on area north of previous search based on CSIRO drift analysis
+Proposed_2024,Ocean Infinity Phase 2 (proposed),Ocean Infinity,,,,"Improved AUV technology",Pending government approval,-28.0,-34.0,93.0,101.0,Based on new analysis by Richard Godfrey (WSPR) and other researchers
+7th_arc_north,7th arc segment (north),ATSB,,,,Reference line,,,-26.0,-30.0,93.0,98.0,Northern section of 7th arc where fuel exhaustion likely occurred
+7th_arc_priority,7th arc priority zone,ATSB,,,,Reference line,,,-34.0,-36.0,91.0,94.0,Highest probability zone based on BTO/BFO analysis
+7th_arc_south,7th arc segment (south),ATSB,,,,Reference line,,,-36.0,-39.5,87.0,91.0,Southern section of 7th arc

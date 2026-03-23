@@ -1,0 +1,136 @@
+{
+  "description": "Search area boundaries as coordinate polygons for MH370 underwater searches",
+  "coordinate_system": "WGS84 (EPSG:4326), [longitude, latitude] pairs",
+  "areas": [
+    {
+      "name": "ATSB_Phase1_Bluefin21",
+      "organization": "JACC / Phoenix International",
+      "period": "April-May 2014",
+      "method": "Bluefin-21 AUV side-scan sonar",
+      "area_km2": 860,
+      "result": "No wreckage",
+      "polygon": [
+        [101.000, -26.883],
+        [101.133, -26.883],
+        [101.133, -26.967],
+        [101.000, -26.967],
+        [101.000, -26.883]
+      ],
+      "notes": "Near acoustic pinger detection site. Abandoned when pinger signals assessed as unlikely from MH370."
+    },
+    {
+      "name": "ATSB_Priority_Search_Area",
+      "organization": "ATSB / Fugro",
+      "period": "October 2014 - January 2017",
+      "method": "Deep-tow side-scan sonar, multibeam, AUV",
+      "area_km2": 120000,
+      "result": "No wreckage",
+      "polygon": [
+        [85.0, -32.0],
+        [99.0, -32.0],
+        [99.0, -39.5],
+        [85.0, -39.5],
+        [85.0, -32.0]
+      ],
+      "notes": "120,000 km2 total. Main search area along 7th arc from ~32S to ~39.5S. Includes wide-area and detailed search phases."
+    },
+    {
+      "name": "ATSB_Wide_Area_Search",
+      "organization": "ATSB / Fugro / Geoscience Australia",
+      "period": "June 2014 - December 2015",
+      "method": "Multibeam bathymetric survey",
+      "area_km2": 278000,
+      "result": "Detailed seabed maps created",
+      "polygon": [
+        [83.0, -28.0],
+        [106.0, -28.0],
+        [106.0, -42.0],
+        [83.0, -42.0],
+        [83.0, -28.0]
+      ],
+      "notes": "Bathymetric survey to map seabed before sonar search. Created unprecedented maps of the Indian Ocean floor."
+    },
+    {
+      "name": "Ocean_Infinity_2018",
+      "organization": "Ocean Infinity",
+      "period": "January - May 2018",
+      "method": "Fleet of 8 Hugin AUVs with side-scan and multibeam",
+      "area_km2": 112000,
+      "result": "No wreckage",
+      "polygon": [
+        [93.0, -25.0],
+        [100.0, -25.0],
+        [100.0, -36.0],
+        [93.0, -36.0],
+        [93.0, -25.0]
+      ],
+      "notes": "Focused on area north of ATSB search, based on CSIRO drift analysis suggesting crash site further north (~28-33S). No-find-no-fee contract."
+    },
+    {
+      "name": "ATSB_Recommended_Extension",
+      "organization": "ATSB (recommendation only)",
+      "period": "2017 (unfunded recommendation)",
+      "method": "Proposed",
+      "area_km2": 25000,
+      "result": "Not searched",
+      "polygon": [
+        [91.0, -33.0],
+        [96.0, -33.0],
+        [96.0, -36.5],
+        [91.0, -36.5],
+        [91.0, -33.0]
+      ],
+      "notes": "ATSB final report recommended extending search to this area. Overlaps with Godfrey WSPR estimate and Kadri hydroacoustic estimate."
+    },
+    {
+      "name": "Godfrey_WSPR_Zone",
+      "organization": "Richard Godfrey (independent researcher)",
+      "period": "2021 analysis",
+      "method": "WSPR signal anomaly analysis",
+      "area_km2": 5000,
+      "result": "Not searched",
+      "polygon": [
+        [94.5, -32.5],
+        [96.0, -32.5],
+        [96.0, -34.0],
+        [94.5, -34.0],
+        [94.5, -32.5]
+      ],
+      "notes": "Centered on 33.177S, 95.3E. Near Broken Ridge. Converges with Kadri 2024 hydroacoustic analysis."
+    },
+    {
+      "name": "Ocean_Infinity_2025_Phase1",
+      "organization": "Ocean Infinity",
+      "period": "March 25-28, 2025",
+      "method": "AUV fleet (Armada vessel)",
+      "area_km2": 1500,
+      "result": "No wreckage (suspended - not the season)",
+      "polygon": [
+        [92.5, -33.0],
+        [95.0, -33.0],
+        [95.0, -34.5],
+        [92.5, -34.5],
+        [92.5, -33.0]
+      ],
+      "notes": "First phase of 2025 search. Suspended after 4 days due to weather/season. Focused on IG Hot Spot area near 34.23S, 93.78E."
+    },
+    {
+      "name": "Ocean_Infinity_2025_Phase2",
+      "organization": "Ocean Infinity",
+      "period": "December 31, 2025 - January 23, 2026",
+      "method": "AUV fleet with side-scan sonar",
+      "area_km2": 7571,
+      "result": "No wreckage",
+      "polygon": [
+        [91.5, -33.0],
+        [95.5, -33.0],
+        [95.5, -36.0],
+        [91.5, -36.0],
+        [91.5, -33.0]
+      ],
+      "notes": "28-day search covering 7,571 km2 of seabed. Focused along 7th arc from 33S-36S, +/-83 km (45 NM) from arc. Centered on IG Hot Spot (34.23S, 93.78E). Announced no findings on March 8, 2026. Total OI cumulative: ~140,000 km2 across all campaigns."
+    }
+  ],
+  "combined_searched_area_km2": 240431,
+  "notes": "Total unique area searched underwater is approximately 240,431 km2 including 2025-2026 Ocean Infinity campaigns. The 2025-2026 search covered 33S-36S along the 7th arc but only scanned 7,571 km2 of the planned 15,000 km2 area."
+}

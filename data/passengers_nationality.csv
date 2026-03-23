@@ -1,0 +1,17 @@
+nationality,passenger_count,crew_count,total,notes
+China,152,0,152,Including 1 dual citizen (US-China)
+Malaysia,38,12,50,Including all 12 crew members
+Indonesia,7,0,7,
+Australia,6,0,6,
+India,5,0,5,
+France,4,0,4,
+United States,3,0,3,Including 1 dual citizen (US-China)
+Iran,2,0,2,Traveling on stolen passports (determined to be asylum seekers)
+Ukraine,2,0,2,
+Canada,2,0,2,
+New Zealand,1,0,1,
+Netherlands,1,0,1,
+Russia,1,0,1,
+Taiwan,1,0,1,
+Hong Kong,1,0,1,Special Administrative Region of China
+total,227,12,239,

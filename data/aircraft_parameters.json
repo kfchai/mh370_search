@@ -1,0 +1,114 @@
+{
+  "aircraft": {
+    "registration": "9M-MRO",
+    "type": "Boeing 777-200ER",
+    "manufacturer_serial": "28420",
+    "line_number": "404",
+    "first_flight": "2002-05-14",
+    "delivery_date": "2002-05-31",
+    "engines": {
+      "type": "Rolls-Royce Trent 892",
+      "count": 2,
+      "thrust_lbf_each": 90000
+    },
+    "dimensions": {
+      "wingspan_m": 60.93,
+      "length_m": 63.73,
+      "height_m": 18.51,
+      "wing_area_m2": 427.8
+    },
+    "weights": {
+      "max_takeoff_kg": 297550,
+      "max_landing_kg": 213180,
+      "operating_empty_kg": 138100,
+      "max_fuel_capacity_kg": 117340,
+      "max_payload_kg": 51290,
+      "actual_fuel_loaded_kg": 49100,
+      "actual_payload_kg": 27356,
+      "actual_takeoff_weight_kg": 214800
+    },
+    "performance": {
+      "max_range_nm": 7725,
+      "cruise_speed_mach": 0.84,
+      "cruise_speed_ktas": 490,
+      "cruise_speed_kgs": 252,
+      "service_ceiling_ft": 43100,
+      "typical_cruise_altitude_ft": 35000,
+      "fuel_burn_at_fl350_kg_per_hr": 5900,
+      "fuel_burn_at_fl400_kg_per_hr": 5200,
+      "holding_fuel_burn_kg_per_hr": 4800
+    },
+    "total_airframe_hours": 53465.21,
+    "total_cycles": 7525,
+    "livery": "Malaysia Airlines standard (silver/blue/red)"
+  },
+  "flight": {
+    "flight_number": "MH370",
+    "icao_callsign": "MAS370",
+    "operator": "Malaysia Airlines",
+    "origin": {
+      "icao": "WMKK",
+      "iata": "KUL",
+      "name": "Kuala Lumpur International Airport",
+      "latitude": 2.7456,
+      "longitude": 101.7072,
+      "elevation_ft": 69
+    },
+    "destination": {
+      "icao": "ZBAA",
+      "iata": "PEK",
+      "name": "Beijing Capital International Airport",
+      "latitude": 40.0799,
+      "longitude": 116.6031,
+      "elevation_ft": 116
+    },
+    "planned_route_distance_nm": 2401,
+    "planned_flight_time_hr": 5.67,
+    "scheduled_departure_local": "2014-03-08T00:35:00+08:00",
+    "actual_departure_local": "2014-03-08T00:41:00+08:00",
+    "actual_departure_utc": "2014-03-07T16:41:00Z",
+    "passengers": 227,
+    "crew": {
+      "flight_crew": 2,
+      "cabin_crew": 10,
+      "total_crew": 12
+    },
+    "total_souls": 239,
+    "cargo_kg": 4566,
+    "pilot_in_command": "Captain Zaharie Ahmad Shah",
+    "first_officer": "First Officer Fariq Abdul Hamid"
+  },
+  "fuel_analysis": {
+    "fuel_at_takeoff_kg": 49100,
+    "fuel_burn_kul_to_igari_kg": 2800,
+    "fuel_remaining_at_igari_kg": 46300,
+    "estimated_burn_rate_after_igari_kg_hr": 5900,
+    "estimated_endurance_from_igari_hr": 7.85,
+    "estimated_fuel_exhaustion_utc": "2014-03-08T00:17:00Z",
+    "fuel_exhaustion_matches_7th_arc": true,
+    "notes": "Fuel exhaustion timing consistent with 7th arc handshake at 00:19 UTC. The ~2 min gap between estimated exhaustion and log-on request is consistent with APU startup after dual engine flameout."
+  },
+  "satcom_system": {
+    "system": "Inmarsat Classic Aero",
+    "terminal": "Honeywell MCS-6000",
+    "satellite": {
+      "name": "Inmarsat-3F1 (I3-F1)",
+      "type": "Geostationary",
+      "orbital_position_deg_east": 64.5,
+      "subsatellite_point": {
+        "latitude": 0.0,
+        "longitude": 64.5
+      }
+    },
+    "ground_earth_station": {
+      "name": "Perth GES",
+      "location": "Perth, Western Australia",
+      "latitude": -31.95,
+      "longitude": 115.86
+    },
+    "bto_description": "Burst Timing Offset - measures round-trip signal delay between aircraft and satellite. Proportional to range. Accuracy ~2 microseconds.",
+    "bfo_description": "Burst Frequency Offset - measures Doppler shift from aircraft-satellite relative motion. Constrains velocity component toward/away from satellite. Accuracy ~3 Hz.",
+    "handshake_interval_minutes": 60,
+    "handshake_protocol": "Aircraft terminal responds to satellite interrogation. Log-on requests are aircraft-initiated (power cycle or system reboot)."
+  }
+}

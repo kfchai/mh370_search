@@ -1,0 +1,28 @@
+timestamp_utc,timestamp_local,event,source,details
+2014-03-07T16:27:00Z,2014-03-08T00:27:00+08:00,Pushback from gate,ATC records,Gate C1 KLIA satellite building
+2014-03-07T16:41:00Z,2014-03-08T00:41:00+08:00,Takeoff,ADS-B/ATC,Runway 32R KLIA
+2014-03-07T16:42:00Z,2014-03-08T00:42:00+08:00,ATC contact established,ATC records,Lumpur Radar frequency
+2014-03-07T17:01:24Z,2014-03-08T01:01:24+08:00,Last ACARS report,ACARS/Inmarsat,Routine position report via ACARS
+2014-03-07T17:07:29Z,2014-03-08T01:07:29+08:00,Last ACARS transmission,ACARS/Inmarsat,Engine health monitoring data
+2014-03-07T17:19:24Z,2014-03-08T01:19:24+08:00,"ATC handoff: ""Contact Ho Chi Minh""",ATC voice recording,"Lumpur Radar: ""Malaysian Three Seven Zero contact Ho Chi Minh 120 decimal 9. Good night."""
+2014-03-07T17:19:29Z,2014-03-08T01:19:29+08:00,"MH370 responds: ""Good night""",ATC voice recording,"""Good night. Malaysian Three Seven Zero."" — last voice communication"
+2014-03-07T17:20:36Z,2014-03-08T01:20:36+08:00,Last ADS-B position,ADS-B,Near IGARI waypoint (6.93N 103.58E)
+2014-03-07T17:21:13Z,2014-03-08T01:21:13+08:00,Transponder stops,Secondary radar,SSR Mode S transponder ceases transmitting. Aircraft disappears from civilian radar.
+2014-03-07T17:22:00Z,2014-03-08T01:22:00+08:00,Turnback begins,Malaysian military radar,Aircraft begins right turn back toward Malaysia (estimated)
+2014-03-07T17:30:00Z,2014-03-08T01:30:00+08:00,Crossing Malaysian peninsula,Malaysian military radar,Primary radar track crossing Kelantan/Perak
+2014-03-07T17:37:00Z,2014-03-08T01:37:00+08:00,ACARS expected but not received,Inmarsat,Scheduled ACARS report not transmitted - system disabled
+2014-03-07T17:52:00Z,2014-03-08T01:52:00+08:00,Over/near Penang,Malaysian military radar,Primary radar shows aircraft near Penang Island
+2014-03-07T18:15:00Z,2014-03-08T02:15:00+08:00,Near waypoint MEKAR,Malaysian military radar,Track consistent with airway N571
+2014-03-07T18:22:12Z,2014-03-08T02:22:12+08:00,Last military radar contact,Malaysian military radar,"Primary radar contact lost 200 NM northwest of Penang, near Andaman Sea"
+2014-03-07T18:25:27Z,2014-03-08T02:25:27+08:00,SATCOM log-on request,Inmarsat 3F-1,"Aircraft-initiated log-on (SATCOM system reboot). First Inmarsat contact since ACARS stopped. Implies SATCOM was powered down then powered back up."
+2014-03-07T18:39:52Z,2014-03-08T02:39:52+08:00,Unanswered phone call,Inmarsat 3F-1,"Ground-to-air call attempt via satellite phone. Rang but not answered. BFO recorded."
+2014-03-07T19:41:00Z,2014-03-08T03:41:00+08:00,2nd arc handshake,Inmarsat 3F-1,"Hourly SATCOM handshake. BTO + BFO recorded. Aircraft on 2nd arc, heading south."
+2014-03-07T20:41:02Z,2014-03-08T04:41:02+08:00,3rd arc handshake,Inmarsat 3F-1,Hourly handshake. BTO + BFO indicate continued southward flight.
+2014-03-07T21:41:24Z,2014-03-08T05:41:24+08:00,4th arc handshake,Inmarsat 3F-1,Hourly handshake. Aircraft on 4th arc.
+2014-03-07T22:41:19Z,2014-03-08T06:41:19+08:00,5th arc handshake,Inmarsat 3F-1,Hourly handshake. BFO values consistent with southward heading.
+2014-03-08T00:10:58Z,2014-03-08T08:10:58+08:00,6th arc handshake,Inmarsat 3F-1,"Handshake ~30 min late (expected 23:41). Last complete handshake pair. BTO + BFO recorded."
+2014-03-08T00:19:29Z,2014-03-08T08:19:29+08:00,7th arc partial handshake,Inmarsat 3F-1,"Aircraft-initiated log-on request (incomplete handshake). Likely caused by power interruption from first engine flameout. Last electronic signal from 9M-MRO."
+2014-03-08T00:19:37Z,2014-03-08T08:19:37+08:00,Final BFO values,Inmarsat 3F-1,"BFO values in final seconds consistent with rapid descent rate (high negative Doppler). Implies aircraft in steep descent/dive."
+2014-03-08T01:15:00Z,2014-03-08T09:15:00+08:00,Expected at Beijing (scheduled),ATC,MH370 expected to arrive Beijing. No arrival. No communications.
+2014-03-08T05:30:00Z,2014-03-08T13:30:00+08:00,Malaysia Airlines confirms loss of contact,Malaysia Airlines press release,Public statement that contact lost with MH370
+2014-03-08T23:14:00Z,2014-03-09T07:14:00+08:00,Second unanswered phone call attempt,Inmarsat 3F-1,Ground-to-air call attempt. No response. BFO indicates no aircraft motion (on ground or submerged).

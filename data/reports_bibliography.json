@@ -1,0 +1,89 @@
+{
+  "description": "Key reports and publications for MH370 analysis",
+  "official_reports": [
+    {
+      "title": "MH370 - Definition of Underwater Search Areas",
+      "author": "ATSB",
+      "date": "2014-06-26",
+      "url": "https://www.atsb.gov.au/publications/investigation_reports/2014/aair/ao-2014-054",
+      "type": "Official report",
+      "key_content": "Initial underwater search area definition based on Inmarsat data"
+    },
+    {
+      "title": "MH370 - Flight Path Analysis Update",
+      "author": "ATSB",
+      "date": "2014-10-08",
+      "url": "https://www.atsb.gov.au/publications/investigation_reports/2014/aair/ao-2014-054",
+      "type": "Official report",
+      "key_content": "Updated flight path analysis with revised BTO/BFO interpretation"
+    },
+    {
+      "title": "The Operational Search for MH370 - Final Report",
+      "author": "ATSB",
+      "date": "2017-10-03",
+      "url": "https://www.atsb.gov.au/sites/default/files/media/5773565/ae-2014-054_final-report.pdf",
+      "type": "Official report",
+      "key_content": "Comprehensive final report on the 120,000 km2 underwater search"
+    },
+    {
+      "title": "MH370 Safety Investigation Report",
+      "author": "Malaysian ICAO Annex 13 Safety Investigation Team",
+      "date": "2018-07-30",
+      "url": "https://reports.aviation-safety.net/2014/20140308-0_B772_9M-MRO.pdf",
+      "type": "Official safety investigation report",
+      "key_content": "Full Malaysian investigation report including flight data, maintenance history, crew information, cargo manifest"
+    },
+    {
+      "title": "First Principles Review - MH370",
+      "author": "ATSB / Boeing / DSTG / Inmarsat / Thales",
+      "date": "2016-12",
+      "url": "https://www.atsb.gov.au/sites/default/files/media/5773565/ae-2014-054_first-principles-review.pdf",
+      "type": "Technical review",
+      "key_content": "Root cause analysis of why the aircraft was not found. Recommended search extension."
+    }
+  ],
+  "key_academic_papers": [
+    {
+      "title": "The search for MH370 and ocean surface drift",
+      "authors": ["David Griffin", "Peter Oke"],
+      "journal": "CSIRO Report",
+      "year": 2017,
+      "key_content": "Debris drift modeling using HYCOM + wind, constraining crash site to ~28-36S on 7th arc"
+    },
+    {
+      "title": "Bayesian Methods in the Search for MH370",
+      "authors": ["Samuel Davey", "Neil Gordon", "Ian Holland", "Mark Rutten", "Jason Williams"],
+      "journal": "Springer",
+      "year": 2016,
+      "isbn": "978-981-10-0379-0",
+      "key_content": "DSTG Bayesian statistical framework for search area prioritization"
+    },
+    {
+      "title": "Signals of opportunity in the search for MH370",
+      "authors": ["Usama Kadri", "et al."],
+      "journal": "Nature Scientific Reports",
+      "year": 2024,
+      "key_content": "Hydroacoustic gravity wave analysis suggesting impact near 33S, 95E"
+    },
+    {
+      "title": "WSPR Propagation Analysis for MH370",
+      "authors": ["Richard Godfrey"],
+      "year": 2021,
+      "url": "http://www.richardgodfrey.co.uk/",
+      "key_content": "WSPR signal anomaly analysis suggesting impact at ~33.18S, 95.3E near Broken Ridge"
+    }
+  ],
+  "data_releases": [
+    {
+      "title": "MH370 Bathymetric Survey Data Release",
+      "author": "Geoscience Australia",
+      "url": "https://www.ga.gov.au/about/projects/marine/mh370-data-release",
+      "key_content": "High-resolution (~100m) bathymetric survey data for the search area"
+    },
+    {
+      "title": "Inmarsat satellite communication logs",
+      "author": "Malaysian Investigation Team / Inmarsat",
+      "key_content": "Raw BTO/BFO data from all handshakes. Released as part of safety investigation report."
+    }
+  ]
+}
